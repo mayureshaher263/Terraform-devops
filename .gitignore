@@ -28,3 +28,5 @@ terra-key-ec2
 # AWS CLI installer
 awscli-bundle/
 awscli-bundle.zip
+
+git-token
